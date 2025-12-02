@@ -1,0 +1,10 @@
+/Users/damiribraimov/rust_program/Pract3/RUST_PR/target/debug/deps/tui_input-be0b584e4e8f22e4.d: /Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.14.0/src/lib.rs /Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.14.0/src/input.rs /Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.14.0/src/backend/mod.rs /Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.14.0/src/backend/crossterm.rs
+
+/Users/damiribraimov/rust_program/Pract3/RUST_PR/target/debug/deps/libtui_input-be0b584e4e8f22e4.rlib: /Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.14.0/src/lib.rs /Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.14.0/src/input.rs /Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.14.0/src/backend/mod.rs /Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.14.0/src/backend/crossterm.rs
+
+/Users/damiribraimov/rust_program/Pract3/RUST_PR/target/debug/deps/libtui_input-be0b584e4e8f22e4.rmeta: /Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.14.0/src/lib.rs /Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.14.0/src/input.rs /Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.14.0/src/backend/mod.rs /Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.14.0/src/backend/crossterm.rs
+
+/Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.14.0/src/lib.rs:
+/Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.14.0/src/input.rs:
+/Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.14.0/src/backend/mod.rs:
+/Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.14.0/src/backend/crossterm.rs:

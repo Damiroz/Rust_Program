@@ -317,7 +317,7 @@ fn render_chat_view(f: &mut Frame, area: ratatui::prelude::Rect, client: &Arc<Ch
                     };
                     
                     let content = match msg.message_type {
-                        MessageType::File => format!("📎 {}", msg.content),
+                        MessageType::File => format!(" 📎 {}", msg.content),
                         _ => msg.content.clone(),
                     };
                     

@@ -1,0 +1,1 @@
+/Users/damiribraimov/rust_program/Pract3/RUST_PR/target/debug/chat_server: /Users/damiribraimov/rust_program/Pract3/RUST_PR/server/src/main.rs /Users/damiribraimov/rust_program/Pract3/RUST_PR/shared/src/lib.rs

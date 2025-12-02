@@ -1,0 +1,10 @@
+/Users/damiribraimov/rust_program/Pract3/RUST_PR/target/debug/deps/hashlink-b5849bd1abe51e08.d: /Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashlink-0.8.4/src/lib.rs /Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashlink-0.8.4/src/linked_hash_map.rs /Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashlink-0.8.4/src/linked_hash_set.rs /Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashlink-0.8.4/src/lru_cache.rs
+
+/Users/damiribraimov/rust_program/Pract3/RUST_PR/target/debug/deps/libhashlink-b5849bd1abe51e08.rlib: /Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashlink-0.8.4/src/lib.rs /Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashlink-0.8.4/src/linked_hash_map.rs /Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashlink-0.8.4/src/linked_hash_set.rs /Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashlink-0.8.4/src/lru_cache.rs
+
+/Users/damiribraimov/rust_program/Pract3/RUST_PR/target/debug/deps/libhashlink-b5849bd1abe51e08.rmeta: /Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashlink-0.8.4/src/lib.rs /Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashlink-0.8.4/src/linked_hash_map.rs /Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashlink-0.8.4/src/linked_hash_set.rs /Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashlink-0.8.4/src/lru_cache.rs
+
+/Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashlink-0.8.4/src/lib.rs:
+/Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashlink-0.8.4/src/linked_hash_map.rs:
+/Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashlink-0.8.4/src/linked_hash_set.rs:
+/Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashlink-0.8.4/src/lru_cache.rs:

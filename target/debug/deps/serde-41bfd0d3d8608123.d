@@ -1,0 +1,14 @@
+/Users/damiribraimov/rust_program/Pract3/RUST_PR/target/debug/deps/serde-41bfd0d3d8608123.d: /Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/damiribraimov/rust_program/Pract3/RUST_PR/target/debug/build/serde-116e4b400d6c5380/out/private.rs
+
+/Users/damiribraimov/rust_program/Pract3/RUST_PR/target/debug/deps/libserde-41bfd0d3d8608123.rlib: /Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/damiribraimov/rust_program/Pract3/RUST_PR/target/debug/build/serde-116e4b400d6c5380/out/private.rs
+
+/Users/damiribraimov/rust_program/Pract3/RUST_PR/target/debug/deps/libserde-41bfd0d3d8608123.rmeta: /Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/damiribraimov/rust_program/Pract3/RUST_PR/target/debug/build/serde-116e4b400d6c5380/out/private.rs
+
+/Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs:
+/Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs:
+/Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs:
+/Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs:
+/Users/damiribraimov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs:
+/Users/damiribraimov/rust_program/Pract3/RUST_PR/target/debug/build/serde-116e4b400d6c5380/out/private.rs:
+
+# env-dep:OUT_DIR=/Users/damiribraimov/rust_program/Pract3/RUST_PR/target/debug/build/serde-116e4b400d6c5380/out
